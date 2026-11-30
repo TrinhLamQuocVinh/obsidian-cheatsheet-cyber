@@ -1,4 +1,4 @@
-# [Lateral Movement](Intro%20to%20C2%20Operations%20with%20Sliver/Lateral%20Movement/Lateral%20Movement.md)
+# [Lateral Movement](Hackthebox/Intro%20to%20C2%20Operations%20with%20Sliver/Lateral%20Movement/Lateral%20Movement.md)
 ### What is the process integrity level of the spawned session through PsExec
 
 ```sh
