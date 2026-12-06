@@ -5,6 +5,7 @@ username: larryburns
 password: IloveMontgommery!
 Host: walnut.local
 ```
+### Take Action
 
 ```sh
 nmap -sCV -oA nmap_output -Pn 10.0.29.101
